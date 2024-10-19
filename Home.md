@@ -13,7 +13,7 @@ Trapezoidal shape section has the following advantages:
 - Provides wider support f and hence can prevent sagging or members sitting on top of it(floor, pavement or roof).
 
 Below is an example of steel trapezoidal section design with HMIBA features (Hybrid Mirror Interlocking Bolt Arrangement).
-[Steel Trapezoidal Section With HMIBA](https://github.com/omytek/THS_INFO/blob/main/THS%20HMIBA1.png)
+![Steel Trapezoidal Hollow Section Profile With HMIBA](https://github.com/omytek/THS_INFO/blob/main/THS%20HMIBA1.png)
 
 
 
