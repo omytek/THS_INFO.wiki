@@ -1,1 +1,1 @@
-Welcome to the THS_INFO wiki!
+Metal Hollow Sections are widely used to construct structure frame for buildings and machines.
